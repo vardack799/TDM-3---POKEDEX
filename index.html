@@ -1,0 +1,72 @@
+    <!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex</title>
+    <link rel="stylesheet" href="src/css/styles.css">
+</head>
+
+<body>
+    <div class="card">
+        <img id="pokemon-img" src="" alt="Pokemon" />
+        <h1 id="pokemon-name"></h1>
+        <p id="pokemon-id"></p>
+        <div class="types">
+            <span class="type normal"></span>
+            <span class="type electric"></span>
+            <span class="type fire"></span>
+            <span class="type ground"></span>
+            <span class="type rock"></span>
+            <span class="type water"></span>
+            <span class="type grass"></span>
+            <span class="type bug"></span>
+            <span class="type flying"></span>
+            <span class="type ice"></span>
+            <span class="type poison"></span>
+            <span class="type fairy"></span>
+            <span class="type fighting"></span>
+            <span class="type psychic"></span>
+            <span class="type steel"></span>
+            <span class="type ghost"></span>
+            <span class="type dark"></span>
+            <span class="type dragon"></span>
+
+        </div>
+        <div class="buttons">
+            <button type="button" class="prev">Prev</button>
+            <button type="button" class="next">Next</button>
+        </div>
+    </div>
+
+    <div id="pokemon-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-modal">&times;</span>
+            <h2 id="modal-name"></h2>
+            <img id="modal-img" src="" alt="pokemon grande">
+
+            <p id="modal-id" class="pokemon-id"></p>
+
+            <div class="modal-info">
+                <p><strong>Altura:</strong> <span id="modal-height"></span> m</p>
+                <p><strong>Peso:</strong> <span id="modal-weight"></span> kg</p>
+                <p><strong>Habilidades:</strong> <span id="modal-abilities"></span></p>
+            </div>
+
+            <div id="modal-stats" class="modal-stats">
+                <p><strong>Estadísticas</strong></p>
+                <p><strong>Hp:</strong> <span id="modal-hp"></span></p>
+                <p><strong>Attack:</strong> <span id="modal-attack"></span></p>
+                <p><strong>Defense:</strong> <span id="modal-defense"></span></p>
+                <p><strong>Special-attack:</strong> <span id="modal-special-attack"></span></p>
+                <p><strong>Special-defense:</strong> <span id="modal-special-defense"></span></p>
+                <p><strong>Speed:</strong> <span id="modal-speed"></span></p>
+                </div>
+            </div>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+</body>
+
+</html>
